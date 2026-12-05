@@ -1,0 +1,22 @@
+# Daily Risk Reporting & Reconciliation Control Pack
+A portfolio project: reconcile a risk feed against a finance ledger, flag limit breaches, report and document.
+
+**Data is synthetic.** NSE tickers are used as labels; prices, holdings and limits are made up.
+
+**Status:** data, Excel pack and documents are built. Alteryx workflow and Tableau dashboard: build from the guides.
+
+| Folder | Contents |
+|---|---|
+| `data/` | Inputs and expected results |
+| `scripts/build.py` | Regenerates data and Excel (needs pandas, openpyxl) |
+| `alteryx/` | Workflow build guide |
+| `excel/` | Daily pack and refresh macro |
+| `tableau/` | Dashboard build guide |
+| `docs/` | SOP, escalation matrix, issue log, UAT log |
+
+## Terms
+- **Exposure:** quantity x price
+- **Concentration:** share of the portfolio in one stock or sector
+- **VaR (95%, 1-day):** loss exceeded on about 1 day in 20, from the last 100 days applied to today's holdings
+- **Reconciliation:** checking two sources agree
+- **Limit:** maximum allowed; Amber above 80% of it, Red above it
