@@ -142,6 +142,18 @@ s.merge_cells("A13:F18"); s["A13"].alignment=Alignment(wrap_text=True,vertical="
 for ws,rng in ((lw2,f"E2:E{len(lr)+1}"),):
     for word,col in (("Red","F4B6B6"),("Amber","FFE699"),("Green","C6EFCE")):
         ws.conditional_formatting.add(rng, FormulaRule(formula=[f'E2="{word}"'], fill=PatternFill("solid",bgColor=col)))
+for r in range(2,n+2):
+    pick=lambda a,b,c: f'=IF(B{r}="Quantity break","{a}",IF(B{r}="Price break","{b}",IF(B{r}="Missing in Finance","{c}","")))'
+    ex[f"D{r}"]=pick("Quantity differs between Risk and Finance; check trade booking","Price differs by more than 0.5%; check price source","Record in Risk but not in Finance ledger")
+    ex[f"E{r}"]=pick("Finance operations","Market data team","Finance operations")
+    ex[f"F{r}"]=pick("Confirm trade quantity and correct source","Verify closing price and correct source","Post the missing record and rerun")
+    ex[f"G{r}"]=f'=IF(B{r}="","","N")'
+    for c in "DEF": ex[f"{c}{r}"].alignment=Alignment(wrap_text=True,vertical="top")
+ex.column_dimensions["D"].width=55; ex.column_dimensions["F"].width=42
+s["A13"]='="Risk and Finance differ by INR "&TEXT(B5,"#,##0")&" across "&B6&" breaks, with "&B7&" duplicate ledger row(s). "&B9&" limit(s) are Red and "&B10&" Amber. Red limits go to the risk manager; breaks stay open until the source is corrected."'
+qa=wb["QA_Checklist"]
+qa["E1"]="How to check"; qa["E1"].font=Font(bold=True,color="FFFFFF"); qa["E1"].fill=H; qa.column_dimensions["E"].width=60
+for i,t in enumerate(["Date column in Risk_Data and Ledger_Data","Count rows in both data tabs","Summary: duplicate ledger rows; log in docs/issue_log.md","Exceptions: columns D and E","Limits tab against docs/escalation_matrix.md","Summary commentary against figures above it","Compare with data/output/reconciliation.csv"],2): qa[f"E{i}"]=t
 wb.save("excel/Daily_Risk_Pack.xlsx")
 print("total",round(total),"var",round(var95),"dups",dups)
 print(m[m.Status!="Matched"][["Ticker","Status","Difference"]].to_string(index=False))

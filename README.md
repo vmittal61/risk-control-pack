@@ -3,15 +3,15 @@ A portfolio project: reconcile a risk feed against a finance ledger, flag limit 
 
 **Data is synthetic.** NSE tickers are used as labels; prices, holdings and limits are made up.
 
-**Status:** data, Excel pack and documents are built. Alteryx workflow and Tableau dashboard: build from the guides.
+**Status:** Excel pack recalculated in LibreOffice. Alteryx workflow and Tableau workbook are script-generated and not yet tested in those tools.
 
 | Folder | Contents |
 |---|---|
 | `data/` | Inputs and expected results |
 | `scripts/build.py` | Regenerates data and Excel (needs pandas, openpyxl) |
-| `alteryx/` | Workflow build guide |
+| `alteryx/` | Workflow and build guide |
 | `excel/` | Daily pack and refresh macro |
-| `tableau/` | Dashboard build guide |
+| `tableau/` | Dashboard workbook and build guide |
 | `docs/` | SOP, escalation matrix, issue log, UAT log |
 
 ## Terms
