@@ -20,3 +20,8 @@ A portfolio project: reconcile a risk feed against a finance ledger, flag limit 
 - **VaR (95%, 1-day):** loss exceeded on about 1 day in 20, from the last 100 days applied to today's holdings
 - **Reconciliation:** checking two sources agree
 - **Limit:** maximum allowed; Amber above 80% of it, Red above it
+
+## Results preview
+Drawn with Python from the expected results, using synthetic data. It is not a Tableau or Alteryx screenshot.
+
+![Results preview](docs/results_preview.png)
