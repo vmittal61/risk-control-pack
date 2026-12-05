@@ -77,3 +77,8 @@ twb=f"""<?xml version='1.0' encoding='utf-8' ?>
 open("tableau/risk_dashboard.twb","w").write(twb)
 import xml.dom.minidom as m
 m.parse("alteryx/risk_control.yxmd"); m.parse("tableau/risk_dashboard.twb"); print("XML ok")
+
+# Indent both files so they are readable line by line
+import xml.etree.ElementTree as ET
+for path in ("alteryx/risk_control.yxmd","tableau/risk_dashboard.twb"):
+    tree=ET.parse(path); ET.indent(tree,space="  "); tree.write(path,encoding="utf-8",xml_declaration=True)
