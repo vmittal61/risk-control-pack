@@ -1,5 +1,4 @@
 # Alteryx build guide
-Save the workflow as `alteryx/risk_control.yxmd`. Check results against `data/expected/`.
 
 ## A. Reconciliation
 1. **Input Data** x2: `risk_system.csv`, `finance_ledger.csv`.
