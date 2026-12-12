@@ -22,6 +22,13 @@ A portfolio project: reconcile a risk feed against a finance ledger, flag limit 
 - **Limit:** maximum allowed; Amber above 80% of it, Red above it
 
 ## Results preview
-Drawn with Python from the expected results, a live trading stocks data. It is not a Tableau or Alteryx screenshot.
+Workflow and dashboard made using live trading stocks data. 
 
-![Results preview](docs/results_preview.png)
+
+## Screenshots
+
+### Alteryx workflow
+![Alteryx workflow](alteryx/Screenshot%202026-12-12%20093550.png)
+
+### Tableau dashboard
+![Tableau dashboard](tableau/dashboard.png)
