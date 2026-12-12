@@ -5,4 +5,4 @@ Connect to `data/output/reconciliation.csv` and `limits.csv` (or the copies in `
 2. **Difference by stock:** Ticker on Rows, SUM(Difference) on Columns, filter out Matched.
 3. **Sector exposure:** Sector on Rows, SUM(Value_Risk) on Columns.
 4. **Limits:** Limit Type and Name on Rows, Actual on Columns, RAG on Color (Red/Amber/Green), Limit on Detail as a reference line per cell.
-5. Put all four on one dashboard titled "Daily Risk Control Dashboard (sample data)".
+5. Put all four on one dashboard titled "Daily Risk Control Dashboard".
