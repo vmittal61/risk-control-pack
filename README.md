@@ -31,4 +31,4 @@ Workflow and dashboard made using live trading stocks data.
 ![Alteryx workflow](alteryx/Screenshot%202026-12-12%20093550.png)
 
 ### Tableau dashboard
-![Tableau dashboard](tableau/Screenshot%2026-12-12%100537.png)
+![Tableau dashboard](tableau/Screenshot%202026-12-12%20100537.png)
