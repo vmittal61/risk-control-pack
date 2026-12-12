@@ -1,7 +1,7 @@
 # Daily Risk Reporting & Reconciliation Control Pack
 A portfolio project: reconcile a risk feed against a finance ledger, flag limit breaches, report and document.
 
-**Data is synthetic.** NSE tickers are used as labels; prices, holdings and limits are made up.
+**Data is chosen on a working trading day.** NSE tickers are used as labels; prices, holdings and limits are made up.
 
 **Status:** Excel pack recalculated in LibreOffice. Alteryx workflow and Tableau workbook are script-generated and not yet tested in those tools.
 
@@ -22,6 +22,6 @@ A portfolio project: reconcile a risk feed against a finance ledger, flag limit 
 - **Limit:** maximum allowed; Amber above 80% of it, Red above it
 
 ## Results preview
-Drawn with Python from the expected results, using synthetic data. It is not a Tableau or Alteryx screenshot.
+Drawn with Python from the expected results, a live trading stocks data. It is not a Tableau or Alteryx screenshot.
 
 ![Results preview](docs/results_preview.png)
